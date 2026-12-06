@@ -1,0 +1,1 @@
+if global.buttonpressed == 1 {timer -= 1/60}

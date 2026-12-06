@@ -3,4 +3,4 @@ if (countdown == 3) {alarm[0]= room_speed
 		sprite_index = spr_countdown3
 	countdown = 2}
 if (countdown == -1) {image_alpha -= 0.05}
-if image_alpha <= 0 {global.buttonpressed = 1 instance_destroy()}
+if image_alpha <= 0 {global.buttonpressed = 1 audio_play_sound(mus_InGameBGM,1,0) instance_destroy()}
