@@ -1,0 +1,1 @@
+if place_meeting(x,y,obj_mousecursor) image_blend = c_blue else image_blend = c_white
