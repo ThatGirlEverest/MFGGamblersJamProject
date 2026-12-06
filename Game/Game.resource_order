@@ -1,4 +1,13 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Font1","order":4,"path":"fonts/Font1/Font1.yy",},
+    {"name":"TitleFont","order":7,"path":"fonts/TitleFont/TitleFont.yy",},
+    {"name":"obj_TitleScreenCursor","order":5,"path":"objects/obj_TitleScreenCursor/obj_TitleScreenCursor.yy",},
+    {"name":"snd_r61beep","order":8,"path":"sounds/snd_r61beep/snd_r61beep.yy",},
+    {"name":"spr_cursor","order":6,"path":"sprites/spr_cursor/spr_cursor.yy",},
+    {"name":"spr_TitleScreen_Box","order":1,"path":"sprites/spr_TitleScreen_Box/spr_TitleScreen_Box.yy",},
+    {"name":"spr_TitleScreenBoxJank","order":2,"path":"sprites/spr_TitleScreenBoxJank/spr_TitleScreenBoxJank.yy",},
+    {"name":"spr_TitleScreenTitlePlaceholder","order":3,"path":"sprites/spr_TitleScreenTitlePlaceholder/spr_TitleScreenTitlePlaceholder.yy",},
+  ],
 }

@@ -11,7 +11,9 @@
   "defaultScriptType":0,
   "Folders":[],
   "ForcedPrefabProjectReferences":[],
-  "IncludedFiles":[],
+  "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"Perfect DOS VGA 437 Win.ttf","CopyToMask":-1,"filePath":"datafiles","name":"Perfect DOS VGA 437 Win.ttf","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+  ],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
@@ -19,12 +21,20 @@
   },
   "name":"Game",
   "resources":[
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Font1","path":"fonts/Font1/Font1.yy",},},
+    {"id":{"name":"TitleFont","path":"fonts/TitleFont/TitleFont.yy",},},
+    {"id":{"name":"obj_TitleScreenCursor","path":"objects/obj_TitleScreenCursor/obj_TitleScreenCursor.yy",},},
+    {"id":{"name":"TitleScreen","path":"rooms/TitleScreen/TitleScreen.yy",},},
+    {"id":{"name":"snd_r61beep","path":"sounds/snd_r61beep/snd_r61beep.yy",},},
+    {"id":{"name":"spr_cursor","path":"sprites/spr_cursor/spr_cursor.yy",},},
+    {"id":{"name":"spr_TitleScreen_Box","path":"sprites/spr_TitleScreen_Box/spr_TitleScreen_Box.yy",},},
+    {"id":{"name":"spr_TitleScreenBoxJank","path":"sprites/spr_TitleScreenBoxJank/spr_TitleScreenBoxJank.yy",},},
+    {"id":{"name":"spr_TitleScreenTitlePlaceholder","path":"sprites/spr_TitleScreenTitlePlaceholder/spr_TitleScreenTitlePlaceholder.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"TitleScreen","path":"rooms/TitleScreen/TitleScreen.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
