@@ -1,0 +1,5 @@
+if (countdown == 3) {alarm[0]= room_speed 
+	audio_play_sound(snd_r61beep,1,0)
+		sprite_index = spr_countdown3
+	countdown = 2}
+if (countdown == -1) {image_alpha -= 0.05}

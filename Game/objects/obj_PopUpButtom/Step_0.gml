@@ -1,1 +1,2 @@
-if place_meeting(x,y,obj_mousecursor) image_blend = c_blue else image_blend = c_white
+if place_meeting(x,y,obj_mousecursor) image_blend = make_colour_rgb(164,155,138) else image_blend = c_white
+if place_meeting(x,y,obj_mousecursor) && mouse_check_button_pressed(1) {instance_create_depth(x,y,-999,obj_countdown) instance_destroy(obj_PopUp) instance_destroy(obj_PopUpButtom)}
