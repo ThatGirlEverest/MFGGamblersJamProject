@@ -27,6 +27,8 @@
     {"name":"spr_TitleScreenTitlePlaceholder","order":3,"path":"sprites/spr_TitleScreenTitlePlaceholder/spr_TitleScreenTitlePlaceholder.yy",},
     {"name":"spr_WindowPopUp","order":11,"path":"sprites/spr_WindowPopUp/spr_WindowPopUp.yy",},
     {"name":"spr_WindowPopUpButton","order":12,"path":"sprites/spr_WindowPopUpButton/spr_WindowPopUpButton.yy",},
+    {"name":"spr_WindowPumpDown","order":29,"path":"sprites/spr_WindowPumpDown/spr_WindowPumpDown.yy",},
+    {"name":"spr_WindowPumpUp","order":28,"path":"sprites/spr_WindowPumpUp/spr_WindowPumpUp.yy",},
     {"name":"Sprite13","order":26,"path":"sprites/Sprite13/Sprite13.yy",},
   ],
 }

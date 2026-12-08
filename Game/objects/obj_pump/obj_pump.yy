@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite13",
-    "path":"sprites/Sprite13/Sprite13.yy",
+    "name":"spr_WindowPumpUp",
+    "path":"sprites/spr_WindowPumpUp/spr_WindowPumpUp.yy",
   },
   "spriteMaskId":null,
   "visible":true,

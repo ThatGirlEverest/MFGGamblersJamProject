@@ -50,6 +50,8 @@
     {"id":{"name":"spr_TitleScreenTitlePlaceholder","path":"sprites/spr_TitleScreenTitlePlaceholder/spr_TitleScreenTitlePlaceholder.yy",},},
     {"id":{"name":"spr_WindowPopUp","path":"sprites/spr_WindowPopUp/spr_WindowPopUp.yy",},},
     {"id":{"name":"spr_WindowPopUpButton","path":"sprites/spr_WindowPopUpButton/spr_WindowPopUpButton.yy",},},
+    {"id":{"name":"spr_WindowPumpDown","path":"sprites/spr_WindowPumpDown/spr_WindowPumpDown.yy",},},
+    {"id":{"name":"spr_WindowPumpUp","path":"sprites/spr_WindowPumpUp/spr_WindowPumpUp.yy",},},
     {"id":{"name":"Sprite13","path":"sprites/Sprite13/Sprite13.yy",},},
   ],
   "resourceType":"GMProject",
