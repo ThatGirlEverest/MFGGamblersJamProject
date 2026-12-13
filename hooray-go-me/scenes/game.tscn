@@ -1,0 +1,215 @@
+[gd_scene format=3 uid="uid://chpl0hy5mgyb3"]
+
+[ext_resource type="Script" uid="uid://bl152lyp5dkc6" path="res://scripts/monitor.gd" id="1_iywne"]
+[ext_resource type="Texture2D" uid="uid://bf7kxulqacdbx" path="res://assets/blimblo.png" id="1_lnu2h"]
+[ext_resource type="Texture2D" uid="uid://d3nee34imddfk" path="res://assets/spr_WindowTallPC.png" id="1_uwrxv"]
+[ext_resource type="FontFile" uid="uid://cqe7x4q7c1jss" path="res://assets/Perfect DOS VGA 437 Win.ttf" id="2_lbhrr"]
+[ext_resource type="Texture2D" uid="uid://jk1flqhtn4hm" path="res://assets/spr_MinReqPopUp.png" id="4_gee14"]
+[ext_resource type="AudioStream" uid="uid://dwqqrkxbehgwi" path="res://assets/samanthasong.mp3" id="5_p57ef"]
+[ext_resource type="AudioStream" uid="uid://dhv7v4dx0gisk" path="res://assets/mus_InGameBGM.ogg" id="6_u5sy4"]
+[ext_resource type="AudioStream" uid="uid://bjjft0xhtkdbg" path="res://assets/VictorySong.wav" id="7_gee14"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p57ef"]
+atlas = ExtResource("1_lnu2h")
+region = Rect2(0, 0, 630, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5sy4"]
+atlas = ExtResource("1_lnu2h")
+region = Rect2(630, 0, 630, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gee14"]
+atlas = ExtResource("1_lnu2h")
+region = Rect2(1260, 0, 630, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tnpc"]
+atlas = ExtResource("1_lnu2h")
+region = Rect2(1890, 0, 630, 106)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vtaks"]
+atlas = ExtResource("1_lnu2h")
+region = Rect2(2520, 0, 630, 106)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yqjtg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p57ef")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5sy4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gee14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tnpc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vtaks")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvpfn"]
+atlas = ExtResource("4_gee14")
+region = Rect2(0, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dinhu"]
+atlas = ExtResource("4_gee14")
+region = Rect2(1920, 0, 1920, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kvuet"]
+atlas = ExtResource("4_gee14")
+region = Rect2(3840, 0, 1920, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_trtic"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kvpfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dinhu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kvuet")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lnu2h"]
+atlas = ExtResource("1_uwrxv")
+region = Rect2(0, 0, 480, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lbhrr"]
+atlas = ExtResource("1_uwrxv")
+region = Rect2(960, 0, 480, 800)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iywne"]
+atlas = ExtResource("1_uwrxv")
+region = Rect2(480, 0, 480, 800)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p57ef"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lnu2h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lbhrr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iywne")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Game" type="Node2D" unique_id=1867529868]
+
+[node name="Monitor" type="ColorRect" parent="." unique_id=197861703 node_paths=PackedStringArray("bar", "text", "timer", "game_music", "samantha", "win_sound", "blimblo", "loaded")]
+custom_minimum_size = Vector2(40, 35)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -508.0
+offset_top = -276.0
+offset_right = -468.0
+offset_bottom = -241.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(19.479675, 12.2112465)
+color = Color(0.07082722, 0.07082721, 0.07082722, 1)
+script = ExtResource("1_iywne")
+bar = NodePath("blimblo/ProgressBar")
+text = NodePath("blimblo/ProgressBar/Label")
+timer = NodePath("Timer")
+game_music = NodePath("../SoundShit/Game")
+samantha = NodePath("../SoundShit/Sclorbus")
+win_sound = NodePath("../SoundShit/Win")
+blimblo = NodePath("blimblo")
+loaded = NodePath("loaded")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Monitor" unique_id=1469137109]
+position = Vector2(20.174877, 8.189173)
+scale = Vector2(0.05000001, 0.050000012)
+sprite_frames = SubResource("SpriteFrames_yqjtg")
+autoplay = "default"
+frame_progress = 0.4872063
+
+[node name="blimblo" type="Node2D" parent="Monitor" unique_id=1544203615]
+
+[node name="ProgressBar" type="ProgressBar" parent="Monitor/blimblo" unique_id=1919832225]
+modulate = Color(0.67058825, 0.69411767, 0.9137255, 1)
+texture_filter = 1
+offset_left = 11.139818
+offset_top = 13.675918
+offset_right = 122.877754
+offset_bottom = 49.67592
+scale = Vector2(0.17153704, 0.17153704)
+theme_override_fonts/font = ExtResource("2_lbhrr")
+theme_override_font_sizes/font_size = 32
+allow_greater = true
+
+[node name="Label" type="Label" parent="Monitor/blimblo/ProgressBar" unique_id=1451168467]
+layout_mode = 0
+offset_left = -52.67118
+offset_top = 34.37278
+offset_right = 367.32883
+offset_bottom = 127.37278
+scale = Vector2(0.49366826, 0.49366826)
+theme_override_font_sizes/font_size = 32
+text = "Estimated Time Remaining: GAY seconds"
+horizontal_alignment = 1
+
+[node name="loaded" type="Node2D" parent="Monitor" unique_id=1534878798]
+visible = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Monitor/loaded" unique_id=1824404244]
+position = Vector2(20.534224, 20.145365)
+scale = Vector2(0.025, 0.025)
+sprite_frames = SubResource("SpriteFrames_trtic")
+autoplay = "default"
+frame_progress = 0.6858417
+
+[node name="Label" type="Label" parent="Monitor/loaded/AnimatedSprite2D" unique_id=1704579035]
+offset_left = -496.92822
+offset_top = 163.7834
+offset_right = -19.928223
+offset_bottom = 198.7834
+scale = Vector2(2.3918881, 2.3918881)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_lbhrr")
+text = "(you won though this is the
+ end of the game congrats)"
+
+[node name="Timer" type="Timer" parent="Monitor" unique_id=410645774]
+wait_time = 60.0
+one_shot = true
+autostart = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1403806847]
+
+[node name="PC" type="AnimatedSprite2D" parent="." unique_id=1538864360]
+position = Vector2(423, -58)
+scale = Vector2(0.50316274, 0.50316274)
+sprite_frames = SubResource("SpriteFrames_p57ef")
+autoplay = "default"
+
+[node name="SoundShit" type="Node" parent="." unique_id=953016367]
+
+[node name="Sclorbus" type="AudioStreamPlayer" parent="SoundShit" unique_id=239614243]
+stream = ExtResource("5_p57ef")
+
+[node name="Game" type="AudioStreamPlayer" parent="SoundShit" unique_id=1950377763]
+stream = ExtResource("6_u5sy4")
+
+[node name="Win" type="AudioStreamPlayer" parent="SoundShit" unique_id=1619184369]
+stream = ExtResource("7_gee14")
