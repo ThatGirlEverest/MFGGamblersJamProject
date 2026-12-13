@@ -9,6 +9,8 @@ extends ColorRect
 @export var blimblo: Node2D
 @export var loaded: Node2D
 
+#var ram_popup := preload()
+#var pump_popup := preload()
 func _ready() -> void {
 	game_music.play()
 	timer.timeout.connect(end_game)

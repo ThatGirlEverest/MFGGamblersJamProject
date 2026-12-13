@@ -49,7 +49,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
-"speed": 15.0
+"speed": 50.0
 }]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kvpfn"]
@@ -142,7 +142,7 @@ position = Vector2(20.174877, 8.189173)
 scale = Vector2(0.05000001, 0.050000012)
 sprite_frames = SubResource("SpriteFrames_yqjtg")
 autoplay = "default"
-frame_progress = 0.2198362
+frame_progress = 0.11199408
 
 [node name="blimblo" type="Node2D" parent="Monitor" unique_id=1544203615]
 
@@ -165,6 +165,7 @@ offset_top = 34.37278
 offset_right = 367.32883
 offset_bottom = 127.37278
 scale = Vector2(0.49366826, 0.49366826)
+theme_override_fonts/font = ExtResource("2_lbhrr")
 theme_override_font_sizes/font_size = 32
 text = "Estimated Time Remaining: GAY seconds"
 horizontal_alignment = 1
@@ -177,7 +178,7 @@ position = Vector2(20.534224, 20.145365)
 scale = Vector2(0.025, 0.025)
 sprite_frames = SubResource("SpriteFrames_trtic")
 autoplay = "default"
-frame_progress = 0.5966568
+frame_progress = 0.17858528
 
 [node name="Label" type="Label" parent="Monitor/loaded/AnimatedSprite2D" unique_id=1704579035]
 offset_left = -496.92822

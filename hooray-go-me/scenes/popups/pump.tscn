@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://brk5prw1kwf18"]
+
+[ext_resource type="Texture2D" uid="uid://b5farux8pb2s5" path="res://assets/spr_WindowPumpDown.png" id="1_5lkl5"]
+[ext_resource type="Texture2D" uid="uid://cecfx6deqb82t" path="res://assets/spr_WindowPumpUp.png" id="2_vyins"]
+[ext_resource type="Script" uid="uid://cb3gpleism467" path="res://scripts/pump.gd" id="3_5lkl5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0u8s"]
+atlas = ExtResource("1_5lkl5")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u87qn"]
+atlas = ExtResource("1_5lkl5")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rr8c"]
+atlas = ExtResource("1_5lkl5")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_npyqc"]
+atlas = ExtResource("2_vyins")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j37kh"]
+atlas = ExtResource("2_vyins")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jrqyt"]
+atlas = ExtResource("2_vyins")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tejdi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0u8s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u87qn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6rr8c")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_npyqc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j37kh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jrqyt")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=1191585659 node_paths=PackedStringArray("button", "label")]
+position = Vector2(494, 229)
+sprite_frames = SubResource("SpriteFrames_tejdi")
+animation = &"down"
+autoplay = "up"
+frame_progress = 0.26235914
+script = ExtResource("3_5lkl5")
+button = NodePath("Button")
+label = NodePath("Label")
+time = 100.0
+
+[node name="Label" type="Label" parent="." unique_id=1180508259]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Button" type="Button" parent="." unique_id=1142726205]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -157.0
+offset_top = -162.0
+offset_right = -157.0
+offset_bottom = -162.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
