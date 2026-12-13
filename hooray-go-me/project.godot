@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="hooray go me"
+run/main_scene="uid://chpl0hy5mgyb3"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://eerl7yqln1fy"
 
 [display]
 
