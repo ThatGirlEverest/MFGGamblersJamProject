@@ -60,11 +60,10 @@ animations = [{
 }]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=1191585659 node_paths=PackedStringArray("button", "label")]
-position = Vector2(494, 229)
 sprite_frames = SubResource("SpriteFrames_tejdi")
 animation = &"down"
 autoplay = "up"
-frame_progress = 0.26235914
+frame_progress = 0.91879624
 script = ExtResource("3_5lkl5")
 button = NodePath("Button")
 label = NodePath("Label")

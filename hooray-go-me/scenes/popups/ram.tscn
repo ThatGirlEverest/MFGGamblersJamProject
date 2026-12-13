@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bjwpdml7li5hw"]
+
+[ext_resource type="Texture2D" uid="uid://c3qc7cq0xx4k0" path="res://assets/spr_WindowSmallRam.png" id="1_75iga"]
+[ext_resource type="Script" uid="uid://dy51hhobofd1d" path="res://scripts/popup.gd" id="2_7jchy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fshu2"]
+atlas = ExtResource("1_75iga")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p5pqa"]
+atlas = ExtResource("1_75iga")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1w2yq"]
+atlas = ExtResource("1_75iga")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a11hq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fshu2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p5pqa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1w2yq")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2fto"]
+
+[node name="Ram" type="AnimatedSprite2D" unique_id=1803766901 node_paths=PackedStringArray("label")]
+sprite_frames = SubResource("SpriteFrames_a11hq")
+frame_progress = 0.2757066
+script = ExtResource("2_7jchy")
+label = NodePath("Label")
+
+[node name="Label" type="Label" parent="." unique_id=1934549742]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Area2D" type="Area2D" parent="." unique_id=298310689]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1800752123]
+scale = Vector2(9, 9)
+shape = SubResource("RectangleShape2D_c2fto")
