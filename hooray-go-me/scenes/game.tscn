@@ -142,7 +142,7 @@ position = Vector2(20.174877, 8.189173)
 scale = Vector2(0.05000001, 0.050000012)
 sprite_frames = SubResource("SpriteFrames_yqjtg")
 autoplay = "default"
-frame_progress = 0.4872063
+frame_progress = 0.2198362
 
 [node name="blimblo" type="Node2D" parent="Monitor" unique_id=1544203615]
 
@@ -177,7 +177,7 @@ position = Vector2(20.534224, 20.145365)
 scale = Vector2(0.025, 0.025)
 sprite_frames = SubResource("SpriteFrames_trtic")
 autoplay = "default"
-frame_progress = 0.6858417
+frame_progress = 0.5966568
 
 [node name="Label" type="Label" parent="Monitor/loaded/AnimatedSprite2D" unique_id=1704579035]
 offset_left = -496.92822
@@ -207,9 +207,12 @@ autoplay = "default"
 
 [node name="Sclorbus" type="AudioStreamPlayer" parent="SoundShit" unique_id=239614243]
 stream = ExtResource("5_p57ef")
+bus = &"Music"
 
 [node name="Game" type="AudioStreamPlayer" parent="SoundShit" unique_id=1950377763]
 stream = ExtResource("6_u5sy4")
+bus = &"Music"
 
 [node name="Win" type="AudioStreamPlayer" parent="SoundShit" unique_id=1619184369]
 stream = ExtResource("7_gee14")
+bus = &"Sfx"
