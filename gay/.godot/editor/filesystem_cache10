@@ -1,0 +1,23 @@
+6d3b77f294a95ad2bb592a87da89201d
+::res://::1797142917
+icon.svg::CompressedTexture2D::7921610983482919010::1797105790::1797105795::1::::<><><>0<>0<>5e89e1016579def7160aa3a2e5dcb573<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://assets/::1797145098
+cursos.png::CompressedTexture2D::1230765930504779016::1796538956::1797142918::1::::<><><>0<>0<>4b0c2b1d42c2ac14c05e117c5d87272e<>res://.godot/imported/cursos.png-f1188f02b4c06bb3591ec46f19fd13da.ctex::
+mus_InGameBGM.ogg::AudioStreamOggVorbis::8049881652644319972::1797145098::1797145099::1::::<><><>0<>0<>9bf23298edc8e2238691263927215604<>res://.godot/imported/mus_InGameBGM.ogg-850d2d8f70af02a2a4556e7542827d4a.oggvorbisstr::
+Perfect DOS VGA 437 Win.ttf::FontFile::1440651204197590326::1796537802::1797142918::1::::<><><>0<>0<>c76bc87eaf4ae6eb22a1d432f94821f5<>res://.godot/imported/Perfect DOS VGA 437 Win.ttf-0479cd2ce8d71f08baec8651ceb2acd1.fontdata::
+spr_countdown1.png::CompressedTexture2D::5375055209048941640::1796590322::1797142918::1::::<><><>0<>0<>c7ee9cb5d9f30f20a7a2ca2ea04fe943<>res://.godot/imported/spr_countdown1.png-98a7bac11357f0765e693aaa0fc67d31.ctex::
+spr_countdown2.png::CompressedTexture2D::2537487031124274378::1796590220::1797142918::1::::<><><>0<>0<>ebe5bb0de546d33073ac000c7af128d5<>res://.godot/imported/spr_countdown2.png-2e153762a5d0754455edba8252675f25.ctex::
+spr_countdown3.png::CompressedTexture2D::6602456817474014232::1796590170::1797142918::1::::<><><>0<>0<>200c5bde01d206a6b60ea4bcdbe04f3c<>res://.godot/imported/spr_countdown3.png-30f461d9023bf805f439350a984dd604.ctex::
+spr_countdownGO.png::CompressedTexture2D::7083336392691907528::1796590384::1797142918::1::::<><><>0<>0<>a3713718a21c734fea31483fbcd0e38d<>res://.godot/imported/spr_countdownGO.png-0e4cb17ee88745efed2342aa7f84d711.ctex::
+spr_MinReqPopUp.png::CompressedTexture2D::7019485670933845869::1797110675::1797110680::1::::<><><>0<>0<>4d779d89eb7ae19208603a5a0fbd4632<>res://.godot/imported/spr_MinReqPopUp.png-cc9b0c1038dfbd3f9dfbe1a9ce698151.ctex::
+spr_mousecursor.png::CompressedTexture2D::5652774630488271245::1796584718::1797142918::1::::<><><>0<>0<>eb196a9f561bf220f0c814c42de8c76d<>res://.godot/imported/spr_mousecursor.png-9fec029a7ce3fae05e148a7831b79c0a.ctex::
+spr_RamAltmanAbbieVer.png::CompressedTexture2D::7745814727816121618::1797110763::1797114430::1::::<><><>0<>0<>a3548958d8885dbb3042d0a8fcde5e5a<>res://.godot/imported/spr_RamAltmanAbbieVer.png-0ab0ddbddccb6aa91c64d855c07187f0.ctex::
+spr_WindowPopUp.png::CompressedTexture2D::5927435546860227527::1796583420::1797142918::1::::<><><>0<>0<>334b34a5b916362052f77216b395fbc9<>res://.godot/imported/spr_WindowPopUp.png-2d70c66f1d1bfb5b2858f2b0a40010c6.ctex::
+spr_WindowPopUpButton.png::CompressedTexture2D::7138821353100166058::1796583472::1797142918::1::::<><><>0<>0<>5fd13e71d8ec4deeea1699c895274b20<>res://.godot/imported/spr_WindowPopUpButton.png-919c4a14897a60514c58037db977e2b6.ctex::
+spr_WindowPumpDown.png::CompressedTexture2D::5619291654456487570::1796691560::1797142918::1::::<><><>0<>0<>ff8ade0b510653c46a2f43a5e0c0f020<>res://.godot/imported/spr_WindowPumpDown.png-86b19644fe0a38884daec5c3ed136662.ctex::
+spr_WindowPumpUp.png::CompressedTexture2D::2915207695922100426::1796691440::1797142918::1::::<><><>0<>0<>8cee9d93af27cbea28319f5f8dd444a3<>res://.godot/imported/spr_WindowPumpUp.png-b7b74d19ffa0a71359a13e9ed934597a.ctex::
+spr_WindowSmallGPU.png::CompressedTexture2D::2704139112849688268::1797110800::1797114430::1::::<><><>0<>0<>f9037b627deb8876aeea82b974492cd4<>res://.godot/imported/spr_WindowSmallGPU.png-febc224801309800fa51b891dd4e5490.ctex::
+spr_WindowSmallRam.png::CompressedTexture2D::4813812544425045277::1797110836::1797114430::1::::<><><>0<>0<>bbd918206a4c94dd53c318dcf427c694<>res://.godot/imported/spr_WindowSmallRam.png-40bb6385e179c343f035916d2f289669.ctex::
+spr_WindowTallPC.png::CompressedTexture2D::8115052655560940656::1797110859::1797114430::1::::<><><>0<>0<>f4a1b62ac8cc43a647e7684eb2938d16<>res://.godot/imported/spr_WindowTallPC.png-57a08efbc12a4e562dc28b0d7ae208d7.ctex::
+ThinkpadBeepTrim.wav::AudioStreamWAV::8870986501779865809::1796540552::1797142918::1::::<><><>0<>0<>b65c652582f7b9b6e6ba2b5a40b351e5<>res://.godot/imported/ThinkpadBeepTrim.wav-fdaca95a1b0c0f2dfce5728dcae0b982.sample::
+VictorySong.wav::AudioStreamWAV::7030080611351588109::1796596620::1797143270::1::::<><><>0<>0<>799a7415ff122cd8dc2f21c1c5597853<>res://.godot/imported/VictorySong.wav-de2933c1b79710f6f3811bafea114a55.sample::
