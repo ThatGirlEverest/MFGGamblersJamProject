@@ -23,6 +23,7 @@ var can_spawn: bool = true
 var can_heat: bool = false
 var heat_cooldown: bool = false
 var heat: float = 0.0
+var won: bool = false
 
 func _ready() -> void {
 	game_music.play()
@@ -36,6 +37,7 @@ func _process(delta: float) -> void {
 	if heat == 1.0:
 		fucking_fail()
 		return
+	if won: heat = 0.0
 	print(heat)
 	pc_sprite.modulate = Color(1.0, 1.0 - heat, 1.0 - heat)
 	bar.value = 111.0/60.0 * (60.0 - timer.time_left)
@@ -54,7 +56,8 @@ func _process(delta: float) -> void {
 }
 
 func fucking_fail() -> void {
-	
+	if won: return
+	get_tree().change_scene_to_file("res://scenes/skissue.tscn")
 }
 
 func end_game() -> void {
@@ -63,6 +66,7 @@ func end_game() -> void {
 	win_sound.finished.connect(samantha.play)
 	blimblo.visible = false
 	loaded.visible = true
+	won = true
 }
 
 func spawn_ram_altman() -> void {

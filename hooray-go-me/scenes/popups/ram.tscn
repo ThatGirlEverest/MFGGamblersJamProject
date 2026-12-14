@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bjwpdml7li5hw"]
 
 [ext_resource type="Texture2D" uid="uid://c3qc7cq0xx4k0" path="res://assets/spr_WindowSmallRam.png" id="1_75iga"]
-[ext_resource type="Script" uid="uid://dy51hhobofd1d" path="res://scripts/popup.gd" id="2_7jchy"]
+[ext_resource type="Script" uid="uid://cvmauopffm512" path="res://scripts/ram.gd" id="2_75iga"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fshu2"]
 atlas = ExtResource("1_75iga")
@@ -34,12 +34,13 @@ animations = [{
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c2fto"]
 
-[node name="Ram" type="AnimatedSprite2D" unique_id=1803766901 node_paths=PackedStringArray("label")]
-scale = Vector2(0.075, 0.075)
+[node name="Ram" type="AnimatedSprite2D" unique_id=1803766901 node_paths=PackedStringArray("area", "label")]
+scale = Vector2(0.05, 0.05)
 sprite_frames = SubResource("SpriteFrames_a11hq")
 autoplay = "default"
 frame_progress = 0.7574172
-script = ExtResource("2_7jchy")
+script = ExtResource("2_75iga")
+area = NodePath("Area2D")
 label = NodePath("Label")
 time = 100.0
 

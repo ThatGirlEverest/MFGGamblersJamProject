@@ -17,9 +17,12 @@ text = "RAM ALTMAN IS COMING FOR YOUR RAM QUICK STOP HIM"
 
 [node name="two" type="AudioStreamPlayer" parent="." index="1" unique_id=1669720517]
 stream = ExtResource("3_db650")
+volume_db = 10.947
 
 [node name="one" type="AudioStreamPlayer" parent="." index="2" unique_id=1663214944]
 stream = ExtResource("4_l812k")
+volume_db = 10.947
 
 [node name="three" type="AudioStreamPlayer" parent="." index="3" unique_id=1285287379]
 stream = ExtResource("5_8lvvo")
+volume_db = 10.947

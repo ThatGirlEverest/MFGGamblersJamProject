@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://t0k6bi6kff2h"]
+
+[ext_resource type="Texture2D" uid="uid://bokf136vyabny" path="res://assets/spr_lpwtitlegraphic.png" id="1_p6dhs"]
+[ext_resource type="FontFile" uid="uid://cqe7x4q7c1jss" path="res://assets/Perfect DOS VGA 437 Win.ttf" id="2_pyl7j"]
+[ext_resource type="Script" uid="uid://dyr3yvtok5s5i" path="res://scenes/button.gd" id="3_b3w7a"]
+[ext_resource type="Script" uid="uid://x8ywu6lxhouo" path="res://scenes/h_slider.gd" id="4_pyl7j"]
+
+[node name="Title" type="Control" unique_id=420898213]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=722118320]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02745098, 0.34509805, 0.28235295, 1)
+
+[node name="SprLpwtitlegraphic" type="Sprite2D" parent="." unique_id=1933370615]
+position = Vector2(576, 225)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_p6dhs")
+
+[node name="Button" type="Button" parent="." unique_id=1181521575]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = 179.04001
+offset_right = 76.0
+offset_bottom = 251.04028
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_pyl7j")
+theme_override_font_sizes/font_size = 64
+text = "play"
+script = ExtResource("3_b3w7a")
+
+[node name="HSlider" type="HSlider" parent="." unique_id=1194195744]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -4.0
+offset_top = 86.95499
+offset_right = 4.0
+offset_bottom = 102.95499
+grow_horizontal = 2
+grow_vertical = 2
+max_value = 1.0
+step = 0.0
+value = 1.0
+script = ExtResource("4_pyl7j")
+
+[node name="vol" type="Label" parent="." unique_id=1224031296]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.5
+offset_top = 42.684998
+offset_right = 29.5
+offset_bottom = 65.685
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_pyl7j")
+theme_override_font_sizes/font_size = 32
+text = "Volume"

@@ -209,7 +209,7 @@ one_shot = true
 autostart = true
 
 [node name="middle" type="Marker2D" parent="Monitor" unique_id=107526942]
-position = Vector2(28.131884, 31.118855)
+position = Vector2(28.747913, 37.09695)
 
 [node name="pc" type="Marker2D" parent="Monitor" unique_id=859313115]
 position = Vector2(47.536728, 19.57212)
@@ -231,7 +231,7 @@ script = ExtResource("9_0tnpc")
 
 [node name="Game" type="AudioStreamPlayer" parent="SoundShit" unique_id=1950377763]
 stream = ExtResource("6_u5sy4")
-volume_db = -80.0
+volume_db = -8.667
 bus = &"Music"
 
 [node name="Win" type="AudioStreamPlayer" parent="SoundShit" unique_id=1619184369]
