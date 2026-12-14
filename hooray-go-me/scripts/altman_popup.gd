@@ -7,7 +7,7 @@ extends PopupAlert
 var target_pos: Marker2D
 
 var altman := preload("res://scenes/popups/ram_altman.tscn")
-func _ready() -> void {
+func _ready() -> void:
 	visible = false
 	await get_tree().process_frame
 	visible = true
@@ -29,5 +29,5 @@ func _ready() -> void {
 		3:
 			three.reparent(get_parent())
 			three.play()
-}
+
 	

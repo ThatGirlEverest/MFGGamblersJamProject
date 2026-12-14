@@ -25,13 +25,13 @@ var heat_cooldown: bool = false
 var heat: float = 0.0
 var won: bool = false
 
-func _ready() -> void {
+func _ready() -> void:
 	game_music.play()
 	timer.timeout.connect(end_game)
-	%Pump.clicked.connect(func() {heat /= 2.0})
-}
+	%Pump.clicked.connect(func(): heat /= 2.0)
 
-func _process(delta: float) -> void {
+
+func _process(delta: float) -> void:
 	heat += (delta / 10.0) / (60 / (61 - timer.time_left))
 	heat = clamp(heat, 0.0, 1.0)
 	if heat == 1.0:
@@ -42,34 +42,35 @@ func _process(delta: float) -> void {
 	pc_sprite.modulate = Color(1.0, 1.0 - heat, 1.0 - heat)
 	bar.value = 111.0/60.0 * (60.0 - timer.time_left)
 	text.text = "Estimated Time Remaining: blorp" + str(roundi(timer.time_left)) + " Seconds."
-	if heat > 0.5 {can_heat = true} else {can_heat = false}
+	if heat > 0.5: can_heat = true
+	else: can_heat = false
 	spawn_heat_warning()
 	if timer.time_left < 50.0 and not timer.is_stopped():
 		spawn_ram_altman()
-		if not ram_spawned {
+		if not ram_spawned:
 			ram_spawned = true
 			var thing := ram_popup.instantiate()
 			blimblo.add_child(thing)
 			thing.global_position = mid.global_position
 			thing.failed.connect(fucking_fail)
-		}
-}
+		
 
-func fucking_fail() -> void {
+
+func fucking_fail() -> void:
 	if won: return
-	get_tree().change_scene_to_file("res://scenes/skissue.tscn")
-}
+	get_tree().change_scene_to_file.call_deferred("res://scenes/skissue.tscn")
 
-func end_game() -> void {
+
+func end_game() -> void:
 	game_music.stop()
 	win_sound.play()
 	win_sound.finished.connect(samantha.play)
 	blimblo.visible = false
 	loaded.visible = true
 	won = true
-}
 
-func spawn_ram_altman() -> void {
+
+func spawn_ram_altman() -> void:
 	if not can_spawn: return
 	can_spawn = false
 	var new_alert := alt_alert.instantiate()
@@ -79,9 +80,9 @@ func spawn_ram_altman() -> void {
 	await get_tree().create_timer(altman_delay).timeout
 	can_spawn = true
 	altman_delay /= 1.1
-}
 
-func spawn_heat_warning() -> void {
+
+func spawn_heat_warning() -> void:
 	print(1)
 	print(heat_cooldown)
 	print(can_heat)
@@ -94,4 +95,3 @@ func spawn_heat_warning() -> void {
 	blimblo.add_child(guy)
 	await get_tree().create_timer(0.3).timeout
 	heat_cooldown = false
-}

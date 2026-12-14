@@ -8,7 +8,7 @@ extends AnimatedSprite2D
 
 signal failed
 
-func _ready() -> void {
+func _ready() -> void:
 	var start_size: Vector2 = scale
 	var tweeny: Tween = create_tween().set_ease(Tween.EASE_IN).set_trans(Tween.TRANS_SPRING)
 	scale = Vector2(0.0, 0.0)
@@ -16,12 +16,11 @@ func _ready() -> void {
 	label.text = text
 	if get_tree(): await get_tree().create_timer(time).timeout
 	clear_alert()
-}
 
-func clear_alert() -> void {
+
+func clear_alert() -> void:
 	queue_free.call_deferred()
-}
 
-func die() -> void {
+
+func die() -> void:
 	failed.emit()
-}

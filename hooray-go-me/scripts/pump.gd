@@ -6,11 +6,11 @@ signal clicked
 var clicking: bool = false
 var click_time: float = 0.25
 
-func _ready() -> void { 
+func _ready() -> void:
 	button.button_down.connect(click)
-}
 
-func click() -> void {
+
+func click() -> void:
 	if clicking: return
 	clicked.emit()
 	clicking = true
@@ -18,4 +18,3 @@ func click() -> void {
 	await get_tree().create_timer(click_time).timeout
 	animation = "up"
 	clicking = false
-}
