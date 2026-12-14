@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://dwqqrkxbehgwi" path="res://assets/samanthasong.mp3" id="5_p57ef"]
 [ext_resource type="AudioStream" uid="uid://dhv7v4dx0gisk" path="res://assets/mus_InGameBGM.ogg" id="6_u5sy4"]
 [ext_resource type="AudioStream" uid="uid://bjjft0xhtkdbg" path="res://assets/VictorySong.wav" id="7_gee14"]
+[ext_resource type="Script" uid="uid://d1nmnmd0iskfo" path="res://scenes/winaudiothingloop.gd" id="9_0tnpc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p57ef"]
 atlas = ExtResource("1_lnu2h")
@@ -111,8 +112,9 @@ animations = [{
 }]
 
 [node name="Game" type="Node2D" unique_id=1867529868]
+position = Vector2(576, 324)
 
-[node name="Monitor" type="ColorRect" parent="." unique_id=197861703 node_paths=PackedStringArray("bar", "text", "timer", "game_music", "samantha", "win_sound", "blimblo", "loaded")]
+[node name="Monitor" type="ColorRect" parent="." unique_id=197861703 node_paths=PackedStringArray("bar", "text", "timer", "game_music", "samantha", "win_sound", "blimblo", "loaded", "mid", "pc", "pc_sprite")]
 custom_minimum_size = Vector2(40, 35)
 anchors_preset = 8
 anchor_left = 0.5
@@ -136,6 +138,9 @@ samantha = NodePath("../SoundShit/Sclorbus")
 win_sound = NodePath("../SoundShit/Win")
 blimblo = NodePath("blimblo")
 loaded = NodePath("loaded")
+mid = NodePath("middle")
+pc = NodePath("pc")
+pc_sprite = NodePath("../PC")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Monitor" unique_id=1469137109]
 position = Vector2(20.174877, 8.189173)
@@ -169,6 +174,7 @@ theme_override_fonts/font = ExtResource("2_lbhrr")
 theme_override_font_sizes/font_size = 32
 text = "Estimated Time Remaining: GAY seconds"
 horizontal_alignment = 1
+paragraph_separator = "blorp"
 
 [node name="loaded" type="Node2D" parent="Monitor" unique_id=1534878798]
 visible = false
@@ -196,6 +202,12 @@ wait_time = 60.0
 one_shot = true
 autostart = true
 
+[node name="middle" type="Marker2D" parent="Monitor" unique_id=107526942]
+position = Vector2(29.466612, 19.57212)
+
+[node name="pc" type="Marker2D" parent="Monitor" unique_id=859313115]
+position = Vector2(47.536728, 19.57212)
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1403806847]
 
 [node name="PC" type="AnimatedSprite2D" parent="." unique_id=1538864360]
@@ -209,9 +221,11 @@ autoplay = "default"
 [node name="Sclorbus" type="AudioStreamPlayer" parent="SoundShit" unique_id=239614243]
 stream = ExtResource("5_p57ef")
 bus = &"Music"
+script = ExtResource("9_0tnpc")
 
 [node name="Game" type="AudioStreamPlayer" parent="SoundShit" unique_id=1950377763]
 stream = ExtResource("6_u5sy4")
+volume_db = -80.0
 bus = &"Music"
 
 [node name="Win" type="AudioStreamPlayer" parent="SoundShit" unique_id=1619184369]

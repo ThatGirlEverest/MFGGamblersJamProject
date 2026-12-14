@@ -5,9 +5,12 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i0cf3"]
 
-[node name="RamAltman" type="Sprite2D" unique_id=936026350]
+[node name="RamAltman" type="Sprite2D" unique_id=936026350 node_paths=PackedStringArray("button")]
+z_index = 5
+scale = Vector2(0.1, 0.1)
 texture = ExtResource("1_acw7d")
 script = ExtResource("2_pmntq")
+button = NodePath("Button")
 
 [node name="Button" type="Button" parent="." unique_id=1512979728]
 anchors_preset = 15

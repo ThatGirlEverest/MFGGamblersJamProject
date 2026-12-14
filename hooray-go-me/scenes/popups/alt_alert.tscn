@@ -6,9 +6,13 @@
 [ext_resource type="AudioStream" uid="uid://da1r2suokpi1n" path="res://assets/audio/mus_InGameBGM.ogg" id="4_l812k"]
 [ext_resource type="AudioStream" uid="uid://cntsgv0t8ja6r" path="res://assets/audio/ram_altman_3.ogg" id="5_8lvvo"]
 
-[node name="Popup" unique_id=450451277 instance=ExtResource("1_xwlki")]
+[node name="Popup" unique_id=450451277 node_paths=PackedStringArray("one", "two", "three") instance=ExtResource("1_xwlki")]
+scale = Vector2(0.03, 0.03)
 frame_progress = 0.27322906
 script = ExtResource("2_vlkva")
+one = NodePath("one")
+two = NodePath("two")
+three = NodePath("three")
 text = "RAM ALTMAN IS COMING FOR YOUR RAM QUICK STOP HIM"
 
 [node name="two" type="AudioStreamPlayer" parent="." index="1" unique_id=1669720517]
