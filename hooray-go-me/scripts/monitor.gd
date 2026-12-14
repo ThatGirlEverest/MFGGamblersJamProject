@@ -27,10 +27,11 @@ var heat: float = 0.0
 func _ready() -> void {
 	game_music.play()
 	timer.timeout.connect(end_game)
+	%Pump.clicked.connect(func() {heat /= 2.0})
 }
 
 func _process(delta: float) -> void {
-	heat += (delta / 200.0) * (60 / (61 - timer.time_left))
+	heat += (delta / 10.0) / (60 / (61 - timer.time_left))
 	heat = clamp(heat, 0.0, 1.0)
 	if heat == 1.0:
 		fucking_fail()
@@ -46,7 +47,7 @@ func _process(delta: float) -> void {
 		if not ram_spawned {
 			ram_spawned = true
 			var thing := ram_popup.instantiate()
-			add_child(thing)
+			blimblo.add_child(thing)
 			thing.global_position = mid.global_position
 			thing.failed.connect(fucking_fail)
 		}
@@ -68,7 +69,7 @@ func spawn_ram_altman() -> void {
 	if not can_spawn: return
 	can_spawn = false
 	var new_alert := alt_alert.instantiate()
-	add_child(new_alert)
+	blimblo.add_child(new_alert)
 	new_alert.global_position = mid.global_position + Vector2(randf_range(-150, 150), randf_range(-100, 100))
 	new_alert.target_pos = mid
 	await get_tree().create_timer(altman_delay).timeout
@@ -86,7 +87,7 @@ func spawn_heat_warning() -> void {
 	heat_cooldown = true
 	var guy = heat_alert.instantiate()
 	guy.global_position = pc_sprite.global_position# + Vector2(randf_range(-50, 50), randf_range(-30, 30))
-	add_child(guy)
+	blimblo.add_child(guy)
 	await get_tree().create_timer(0.3).timeout
 	heat_cooldown = false
 }

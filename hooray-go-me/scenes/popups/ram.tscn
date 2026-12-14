@@ -37,6 +37,7 @@ animations = [{
 [node name="Ram" type="AnimatedSprite2D" unique_id=1803766901 node_paths=PackedStringArray("label")]
 scale = Vector2(0.075, 0.075)
 sprite_frames = SubResource("SpriteFrames_a11hq")
+autoplay = "default"
 frame_progress = 0.7574172
 script = ExtResource("2_7jchy")
 label = NodePath("Label")

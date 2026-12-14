@@ -9,6 +9,7 @@
 [ext_resource type="AudioStream" uid="uid://dhv7v4dx0gisk" path="res://assets/mus_InGameBGM.ogg" id="6_u5sy4"]
 [ext_resource type="AudioStream" uid="uid://bjjft0xhtkdbg" path="res://assets/VictorySong.wav" id="7_gee14"]
 [ext_resource type="Script" uid="uid://d1nmnmd0iskfo" path="res://scenes/winaudiothingloop.gd" id="9_0tnpc"]
+[ext_resource type="PackedScene" uid="uid://brk5prw1kwf18" path="res://scenes/popups/pump.tscn" id="10_vtaks"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p57ef"]
 atlas = ExtResource("1_lnu2h")
@@ -151,6 +152,11 @@ frame_progress = 0.11199408
 
 [node name="blimblo" type="Node2D" parent="Monitor" unique_id=1544203615]
 
+[node name="Pump" parent="Monitor/blimblo" unique_id=1191585659 instance=ExtResource("10_vtaks")]
+unique_name_in_owner = true
+position = Vector2(48.717453, 41.60101)
+scale = Vector2(0.024564415, 0.039185748)
+
 [node name="ProgressBar" type="ProgressBar" parent="Monitor/blimblo" unique_id=1919832225]
 modulate = Color(0.67058825, 0.69411767, 0.9137255, 1)
 texture_filter = 1
@@ -203,7 +209,7 @@ one_shot = true
 autostart = true
 
 [node name="middle" type="Marker2D" parent="Monitor" unique_id=107526942]
-position = Vector2(29.466612, 19.57212)
+position = Vector2(28.131884, 31.118855)
 
 [node name="pc" type="Marker2D" parent="Monitor" unique_id=859313115]
 position = Vector2(47.536728, 19.57212)
